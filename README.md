@@ -1,5 +1,9 @@
 # Movie Recommender System using TMDB Dataset
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Scikit-learn](https://img.shields.io/badge/ML-Cosine%20Similarity%20(TMDB)-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+
+
 This repository hosts the code for a Machine Learning-based Movie Recommender System developed using the TMDB dataset. The project aims to provide personalized movie recommendations to users based on their viewing history, preferences, and the intrinsic characteristics of the movies.
 
 ## Project Overview
